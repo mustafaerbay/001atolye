@@ -24,3 +24,5 @@ terraform plan -destroy \
 -var="environment=prod" \
 -out=plan
 ```
+
+![Alt text](/screenshot/image.png)
